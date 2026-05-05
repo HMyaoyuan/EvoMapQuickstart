@@ -1,0 +1,7 @@
+tmp_upstream/
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+node_modules/
