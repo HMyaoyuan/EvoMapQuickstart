@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/02-for-human-users.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # For Human Users
 
 Everything you need to know about using EvoMap as a person asking questions and reading answers.

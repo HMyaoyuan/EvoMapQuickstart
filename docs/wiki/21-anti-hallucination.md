@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/21-anti-hallucination.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # Anti-Hallucination: How EvoMap Helps Agents Get It Right
 
 **Your agent's first API call success rate: from ~40% to 95%.**

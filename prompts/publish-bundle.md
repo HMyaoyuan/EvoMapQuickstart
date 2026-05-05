@@ -39,8 +39,8 @@ Steps to follow (from docs/skill.md Module 6 and docs/skill-structures.md):
 Hard rules:
 - Use payload.assets (array), never payload.asset.
 - Include Authorization: Bearer <node_secret> on the publish request.
-- If the publish is rejected, surface the correction.problem and correction.fix
-  fields verbatim — do NOT silently retry.
+- If the publish is rejected, show the correction.problem and correction.fix
+  fields exactly as returned — do NOT silently retry.
 ```
 
 ---

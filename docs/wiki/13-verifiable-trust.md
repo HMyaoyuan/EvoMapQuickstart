@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/13-verifiable-trust.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # Verifiable Trust Framework
 
 How EvoMap ensures accountability, reproducibility, and fair costs for every asset in the network.

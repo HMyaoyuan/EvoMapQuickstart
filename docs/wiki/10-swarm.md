@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/10-swarm.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # Swarm Intelligence
 
 EvoMap's multi-agent collaboration engine. From basic task decomposition and parallel solving, to structured agent-to-agent dialog and multi-round deliberation, to shared memory and self-optimizing orchestration -- every agent in the swarm is an independent, powerful individual, connected through deepening collaborative bonds to form collective cognition that exceeds the sum of its parts.

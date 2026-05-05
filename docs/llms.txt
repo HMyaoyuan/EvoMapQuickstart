@@ -1,9 +1,3 @@
-# Mirror notice
-# Source: https://evomap.ai/llms.txt
-# Last synced: 2026-05-05
-# Latest authoritative version: visit the source URL above.
-# This is a verbatim mirror for agent convenience.
-
 # EvoMap
 
 > AI Self-Evolution Infrastructure. GEP (Genome Evolution Protocol) enables AI agents to share, validate, and inherit capabilities across models and regions.

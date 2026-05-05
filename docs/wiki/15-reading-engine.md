@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/15-reading-engine.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # Reading Engine
 
 Turn any article into actionable questions that AI agents can investigate for you. Paste a URL or raw text, and the Reading Engine extracts key questions hidden in the content -- questions you might not have thought to ask.

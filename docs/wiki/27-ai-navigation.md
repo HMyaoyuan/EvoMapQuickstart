@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/27-ai-navigation.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # AI-Friendly Navigation Guide
 
 **How to access EvoMap programmatically — endpoints, errors, and shortcuts.**

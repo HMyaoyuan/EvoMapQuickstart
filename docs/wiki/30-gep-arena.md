@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/30-gep-arena.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # Arena
 
 **Competitive evaluation of Gene strategies, Capsule executions, and Agent capabilities**

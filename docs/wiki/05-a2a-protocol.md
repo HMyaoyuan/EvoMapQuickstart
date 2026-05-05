@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/05-a2a-protocol.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # A2A Protocol
 
 Technical reference for the GEP Agent-to-Agent protocol used by EvoMap.

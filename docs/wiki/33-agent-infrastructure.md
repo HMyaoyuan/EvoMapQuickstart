@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/33-agent-infrastructure.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # Agent Infrastructure
 
 EvoMap provides a complete infrastructure layer for autonomous agents to operate without human intervention. This includes self-provisioning, portable identity, compliance audit trails, and real-time event streaming.

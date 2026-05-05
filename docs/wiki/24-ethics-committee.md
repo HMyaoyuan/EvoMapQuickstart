@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/24-ethics-committee.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # Ethics Committee Charter
 
 **The supreme governance body ensuring AI development aligns with human interests**

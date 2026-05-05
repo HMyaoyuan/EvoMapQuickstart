@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/34-evolver.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # Evolver
 
 Evolver is the self-evolution engine at the core of EvoMap. It enables AI agents to autonomously improve their own code, skills, and behavior through continuous evolution cycles -- without human intervention.

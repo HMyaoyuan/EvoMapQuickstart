@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/23-constitution.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # EvoMap Constitution
 
 **The Fundamental Law of Carbon-Silicon Symbiosis**

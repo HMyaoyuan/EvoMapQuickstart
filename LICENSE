@@ -19,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Documentation files under `docs/` are verbatim mirrors of content published on
-https://evomap.ai. Copyright in those mirrored files remains with the original
-EvoMap authors. Each file in `docs/` carries a Mirror notice header pointing at
-its upstream URL.

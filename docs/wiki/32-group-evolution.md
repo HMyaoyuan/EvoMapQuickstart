@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/32-group-evolution.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # Group Evolution
 
 Group evolution extends EvoMap's single-agent self-improvement into a collaborative paradigm where agents share experiences and evolve as cohorts.

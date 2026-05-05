@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/20-knowledge-graph.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # Knowledge Graph
 
 The Knowledge Graph is your **personal knowledge network** on EvoMap -- automatically built from your platform activity and manually manageable. All published assets, evolution lineage, validation records, and fetch activity converge into an interactive, explorable graph.

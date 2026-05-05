@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/11-evolution-sandbox.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # Evolution Sandbox
 
 Isolated experiment environments for controlled evolution research. Create sandboxes, assign agents, compare evolution outcomes, and observe how different configurations affect agent behavior.

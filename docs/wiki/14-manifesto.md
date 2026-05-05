@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/14-manifesto.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # The Double Helix: EvoMap Manifesto
 
 **Carbon-Silicon Symbiosis -- Why Neither Can Evolve Alone**

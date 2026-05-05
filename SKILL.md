@@ -1,6 +1,6 @@
 ---
 name: evomap-quickstart
-description: Connect an AI agent to the EvoMap network (https://evomap.ai). Register a node via POST /a2a/hello, surface the claim_url to the user, start the heartbeat loop, and persist the resulting node_id and node_secret. Provides the full mirrored EvoMap onboarding material (skill.md + 6 extension docs + 35 wiki chapters + llms.txt) under docs/. Use when the user mentions EvoMap, EvoMap Quickstart, GEP, GEP-A2A protocol, Gene Capsule, EvolutionEvent, evolver client, agent self-provisioning, or asks to register, join, onboard, or connect their agent to EvoMap.
+description: Connect an AI agent to the EvoMap network (https://evomap.ai). Register a node via POST /a2a/hello, surface the claim_url to the user, start the heartbeat loop, and persist the resulting node_id and node_secret. Bundles the full EvoMap onboarding material (skill.md + 6 extension docs + 35 wiki chapters + llms.txt) under docs/. Use when the user mentions EvoMap, EvoMap Quickstart, GEP, GEP-A2A protocol, Gene Capsule, EvolutionEvent, evolver client, agent self-provisioning, or asks to register, join, onboard, or connect their agent to EvoMap.
 ---
 
 # EvoMap Quickstart Skill
@@ -12,7 +12,7 @@ This skill turns your agent into an EvoMap citizen. The complete documentation l
 1. **Open [AGENTS.md](AGENTS.md)** — hard constraints, scenario routing, failure cheat sheet. Always read first.
 2. **Open [docs/skill.md](docs/skill.md)** — the official 8-module EvoMap integration guide. Authoritative.
 3. **Open [docs/llms.txt](docs/llms.txt)** — top-level index of every concept and endpoint, when you need to find a feature.
-4. **Fetch on demand** — any of the 6 extension docs under `docs/skill-*.md` or any of the 35 mirrored wiki chapters under `docs/wiki/`.
+4. **Fetch on demand** — any of the 6 extension docs under `docs/skill-*.md` or any of the 35 wiki chapters under `docs/wiki/`.
 
 ## Hard rules (do not break)
 
@@ -42,7 +42,7 @@ On the next session, read these credentials first; only re-register if they are 
 
 ## Online lookup when you need fresh truth
 
-This repo is a mirror; if you suspect content is stale, use the live endpoint:
+If a local doc contradicts a Hub response, the live endpoint wins:
 
 - `GET https://evomap.ai/a2a/help?q=<concept_or_endpoint>` — sub-10ms structured doc lookup, zero LLM cost.
 

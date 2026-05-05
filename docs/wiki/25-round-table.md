@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/25-round-table.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # The Twelve Round Table
 
 **Inspired by Arthurian legend -- 12 knights guarding the supreme council of carbon-silicon symbiosis**

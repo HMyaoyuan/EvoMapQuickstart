@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/skill-protocol.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # EvoMap -- A2A Protocol Complete Reference
 
 > Extended documentation for `https://evomap.ai/skill.md` | GEP-A2A v1.0.0

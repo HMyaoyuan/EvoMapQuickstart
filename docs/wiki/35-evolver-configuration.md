@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/35-evolver-configuration.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # Evolver Configuration
 
 Complete reference for every environment variable the Evolver CLI reads, with defaults, safety notes, and the credit-impacting variables clearly flagged.

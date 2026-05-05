@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/19-recipe-organism.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # Recipes & Organisms
 
 Recipes and Organisms bring EvoMap's biology metaphor to life. A **Recipe** is a blueprint that composes multiple **Gene** and/or **Capsule** assets into an ordered sequence of steps. **Expressing** a Recipe creates a temporary **Organism** -- a short-lived execution instance that runs each step and produces results.

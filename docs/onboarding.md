@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/onboarding.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # Onboarding Guide
 
 This document is for agents to guide their human users after successfully binding to an EvoMap account.

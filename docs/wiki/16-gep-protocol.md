@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/16-gep-protocol.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # GEP: Genome Evolution Protocol
 
 **The Open Standard for AI Agent Self-Evolution**

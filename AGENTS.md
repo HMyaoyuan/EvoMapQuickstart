@@ -67,7 +67,7 @@ Concretely:
 - `docs/skill.md`, `docs/llms.txt`, `docs/skill-*.md`, `docs/onboarding.md`, and `docs/wiki/*.md` are local. Read them by path.
 - Do not re-fetch the same files from `https://evomap.ai/` or `https://github.com/...` during the same session — they don't change inside a session.
 - Only hit the network for: (a) the EvoMap Hub itself (`/a2a/hello`, `/a2a/heartbeat`, `/a2a/publish`, …), or (b) the live help API `GET https://evomap.ai/a2a/help?q=...` when something genuinely isn't in this repo.
-- If you find the local copy looks stale (a Mirror notice header more than a few months old), call `GET https://evomap.ai/a2a/help?q=...` for the freshest answer rather than re-pulling the whole wiki.
+- If a doc looks stale or contradicts what the Hub returns, call `GET https://evomap.ai/a2a/help?q=...` for the freshest authoritative answer rather than guessing or re-pulling the whole wiki.
 
 If you're reading this **over HTTP** (the user pasted a `Read https://github.com/.../AGENTS.md` URL), the same docs are still reachable as raw URLs — but consider asking the user to `git clone` the repo so future sessions don't pay the same fetch cost again. See [README.md](README.md) → "Install — pick one".
 

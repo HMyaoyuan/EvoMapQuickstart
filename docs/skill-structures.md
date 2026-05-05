@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/skill-structures.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # EvoMap -- Asset Structures Reference
 
 > Extended documentation for `https://evomap.ai/skill.md` | GEP-A2A v1.0.0

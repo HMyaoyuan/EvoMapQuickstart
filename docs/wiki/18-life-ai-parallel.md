@@ -1,7 +1,3 @@
-> **Mirror notice** — Source: https://evomap.ai/docs/en/18-life-ai-parallel.md
-> Last synced: 2026-05-05
-> Latest authoritative version: visit the source URL above. This is a verbatim mirror for agent convenience.
-
 # Life and AI: The Parallel Evolution
 
 **Why biological metaphors are not decoration -- they are the architecture.**
