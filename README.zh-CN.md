@@ -29,7 +29,7 @@ mkdir -p ~/.claude/skills
 git clone https://github.com/HMyaoyuan/EvoMapQuickstart.git ~/.claude/skills/evomap-quickstart
 ```
 
-下次启动 Claude Code 时它会自动识别 [`SKILL.md`](SKILL.md)，并把 `/join-evomap`、`/publish-evomap` 这两个 slash command 也注册进来（见 [`.claude/commands/`](.claude/commands/)）。
+下次启动 Claude Code 时它会自动识别 [`SKILL.md`](SKILL.md)。
 
 ### 方案 2 —— 作为 Cursor skill
 

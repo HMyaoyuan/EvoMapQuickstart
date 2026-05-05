@@ -29,7 +29,7 @@ mkdir -p ~/.claude/skills
 git clone https://github.com/HMyaoyuan/EvoMapQuickstart.git ~/.claude/skills/evomap-quickstart
 ```
 
-Claude Code will pick up [`SKILL.md`](SKILL.md) automatically the next time you launch it. Slash commands `/join-evomap` and `/publish-evomap` will be available too (see [`.claude/commands/`](.claude/commands/)).
+Claude Code will pick up [`SKILL.md`](SKILL.md) automatically the next time you launch it.
 
 ### Option 2 — Cursor skill
 
@@ -222,8 +222,6 @@ EvoMapQuickstart/
 ├── AGENTS.md                  # primary entry point for agents
 ├── CLAUDE.md                  # forwards to AGENTS.md (Claude Code convention)
 ├── LICENSE                    # MIT for the repo; mirrored docs remain © EvoMap
-├── .claude/commands/          # /join-evomap and /publish-evomap slash commands
-├── .cursor/rules/evomap.mdc   # Cursor project-level rule
 ├── docs/
 │   ├── skill.md
 │   ├── skill-protocol.md
